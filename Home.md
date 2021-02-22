@@ -15,7 +15,7 @@
 * Ley de Amdahl  
 * Escalabilidad  
 
-  Notebook de paralelización con hilos POSIX - pi [ipynb](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/omp/threads_posix.ipynb)  
+  Notebook de paralelización con hilos POSIX - pi [ipynb](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/2_omp/threads_posix.ipynb)  
 
 ### Paralelismo con arquitecturas de memoria compartida - OpenMP
 * Generalidades  
@@ -24,9 +24,9 @@
 * Sincronización
 * Anidamiento
 
-  Diapositivas [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/omp/5-openMP.pdf)
+  Diapositivas [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/2_omp/5-openMP.pdf)
 
-  Notebook de paralelización con OpenMP - pi [ipynb](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/omp/openMP.ipynb)
+  Notebook de paralelización con OpenMP - pi [ipynb](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/2_omp/openMP.ipynb)
 
   OpenMP Books [web](https://www.openmp.org/resources/openmp-books/)
 
@@ -43,8 +43,8 @@
   CUDA programming guide [web](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html) - 
   Instalación de CUDA en Colab [web](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/cuda/CUDA_Colab_install)
 
-    * CUDA occupancy calculator [xls](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/cuda/CUDA_Occupancy_Calculator.xls)
-    * CUDA pi [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/cuda/pi.cu)
+    * CUDA occupancy calculator [xls](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/3_cuda/CUDA_Occupancy_Calculator.xls)
+    * CUDA pi [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/3_cuda/pi.cu)
 
 ### Paralelismo con arquitecturas de memoria distribuida - MPI
 * Clusters
@@ -52,17 +52,17 @@
 * Librería MPI
 * Aplicaciones 
 
-  mpi_test [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/mpi_test.c)	
+  mpi_test [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/4_mpi/mpi_test.c)	
 
-  mpi_bcast [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/mpi_bcast-test.c)	
+  mpi_bcast [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/4_mpi/mpi_bcast-test.c)	
 
-  mpi_gather [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/mpi_gather-test.c)	
+  mpi_gather [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/4_mpi/mpi_gather-test.c)	
 
-  mpi_scatter [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/mpi_scatter-test.c)	
+  mpi_scatter [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/4_mpi/mpi_scatter-test.c)	
 
-  Diapositivas [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/6-MPI.pdf)
+  Diapositivas [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/4_mpi/6-MPI.pdf)
   
-  Instrucciones para instalar openMPI [text](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/mpi/MPI_configurar-cluster-cloud.txt) 
+  Instrucciones para instalar openMPI [text](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/4_mpi/MPI_configurar-cluster-cloud.txt) 
 
 ## Bibliografía
 * Programming massively parallel processos, Kirk David, Hwu Wen-Mei. Editorial Morgan Kaufmann. 2010.
