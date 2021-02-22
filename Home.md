@@ -1,5 +1,5 @@
 # Parallel Computing 
-2021-1
+20211-1
 
 [César Pedraza Bonilla](http://dis.unal.edu.co/~capedrazab/)
 
@@ -9,12 +9,13 @@
 
 ### Introducción
 
-* Computación paralela. Generalidades [ppt](https://github.com/capedrazab/pc-20211/blob/master/introduccion_computacion_paralela.pptx)
-* Modelos de paralelismo [pdf](https://github.com/capedrazab/pc-20211/blob/master/2-modelosParalelismo.pdf)
-* Medición de rendimiento [pdf](https://github.com/capedrazab/pc-20211/blob/master/3-AnalisisRendimiento.pdf)
+* Computación paralela. Generalidades [ppt](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/1_intro/introduccion_computacion_paralela.pptx)
+* Modelos de paralelismo [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/1_intro/2-modelosParalelismo.pdf)
+* Medición de rendimiento [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/1_intro/pc3-AnalisisRendimiento.pdf)
 * Ley de Amdahl  
 * Escalabilidad  
 
+  Notebook de paralelización con hilos POSIX - pi [ipynb](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/omp/threads_posix.ipynb)  
 
 ### Paralelismo con arquitecturas de memoria compartida - OpenMP
 * Generalidades  
@@ -23,7 +24,9 @@
 * Sincronización
 * Anidamiento
 
-  Diapositivas [pdf](https://github.com/capedrazab/pc-20211/blob/master/5-openMP.pdf)
+  Diapositivas [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/omp/5-openMP.pdf)
+
+  Notebook de paralelización con OpenMP - pi [ipynb](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/omp/openMP.ipynb)
 
   OpenMP Books [web](https://www.openmp.org/resources/openmp-books/)
 
@@ -38,10 +41,10 @@
 * Consideraciones para rendimiento
 
   CUDA programming guide [web](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html) - 
-  Instalación de CUDA en Colab [web](https://github.com/capedrazab/pc-20211/blob/master/CUDA_Colab_install)
+  Instalación de CUDA en Colab [web](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/cuda/CUDA_Colab_install)
 
-    * CUDA occupancy calculator [xls](https://github.com/capedrazab/pc-20211/blob/master/CUDA_Occupancy_Calculator.xls)
-    * CUDA pi [src](https://github.com/capedrazab/pc-20211/blob/master/pi.cu)
+    * CUDA occupancy calculator [xls](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/cuda/CUDA_Occupancy_Calculator.xls)
+    * CUDA pi [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/cuda/pi.cu)
 
 ### Paralelismo con arquitecturas de memoria distribuida - MPI
 * Clusters
@@ -49,15 +52,17 @@
 * Librería MPI
 * Aplicaciones 
 
-  mpi_test [src](https://github.com/capedrazab/pc-20202/blob/master/mpi_test.c)	
+  mpi_test [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/mpi_test.c)	
 
-  mpi_bcast [src](https://github.com/capedrazab/pc-20202/blob/master/mpi_bcast-test.c)	
+  mpi_bcast [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/mpi_bcast-test.c)	
 
-  mpi_gather [src](https://github.com/capedrazab/pc-20202/blob/master/mpi_gather-test.c)	
+  mpi_gather [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/mpi_gather-test.c)	
 
-  mpi_scatter [src](https://github.com/capedrazab/pc-20202/blob/master/mpi_scatter-test.c)	
+  mpi_scatter [src](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/mpi_scatter-test.c)	
 
-  Diapositivas [pdf](https://github.com/capedrazab/pc-20202/blob/master/6-MPI.pdf)
+  Diapositivas [pdf](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/pc/mpi/6-MPI.pdf)
+  
+  Instrucciones para instalar openMPI [text](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/mpi/MPI_configurar-cluster-cloud.txt) 
 
 ## Bibliografía
 * Programming massively parallel processos, Kirk David, Hwu Wen-Mei. Editorial Morgan Kaufmann. 2010.
@@ -65,10 +70,10 @@
 * Parallel Programming. Rauber Thomas, Rnger Gudula. Editorial Springer. 2010.
 
 ## Otros
-* Instrucciones para instalar kernel de c para jupyter [text](https://github.com/capedrazab/pc-20202/blob/master/jupyter_ckernel_docker_install) (previamente instalar jupyter)
-* Notebook de paralelización con hilos POSIX - pi [ipynb](https://github.com/capedrazab/pc-20202/blob/master/threads_posix.ipynb)  
-* Notebook de paralelización con OpenMP - pi [ipynb](https://github.com/capedrazab/pc-20202/blob/master/openMP.ipynb)
-* Instrucciones para instalar openMPI [text](https://github.com/capedrazab/pc-20202/blob/master/MPI_configurar-cluster-cloud.txt) 
+* Instrucciones para instalar kernel de c para jupyter [text](https://dis.unal.edu.co/~capedrazab/material_cursos/20211/jupyter_ckernel_docker_install) (previamente instalar jupyter)
+
+
+
 
 ## Prácticas
 
